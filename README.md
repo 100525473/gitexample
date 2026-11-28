@@ -1,7 +1,7 @@
 # gitexample
 example
 
-## example
-header
+## header
+
 *lucas
 *example
